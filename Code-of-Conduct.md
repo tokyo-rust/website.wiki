@@ -22,7 +22,7 @@ Harassment includes, but is not limited to: offensive comments related to gender
 
 All participants must refrain from disruptive speech or actions, or any other behavior that interferes with the event itself or with other participants. Furthermore, do not bring any items that are prohibited by law or dangerous items that could cause harm or fear to other participants.
 
-If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a nearby event staff member immediately. Alternatively, you may contact us through the inquiry form for each event. When you contact us, please rest assured that we will handle your personal information, including your name, anonymously and in compliance with all applicable laws and regulations, including the Act on the Protection of Personal Information.
+If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact a nearby event staff member immediately. When you contact us, please rest assured that we will handle your personal information, including your name, anonymously and in compliance with all applicable laws and regulations, including the Act on the Protection of Personal Information.
 
 ## Enforcement for Violations
 
@@ -56,7 +56,7 @@ Last Updated: August 4, 2025
 
 すべての参加者は、破壊的な言動や、イベントそのものや他のイベント参加者にとって妨害となる行為その他の行為をしないでください。また、法令で所持・携帯が禁止されている物、または他の参加者に危害を加えたり、恐怖を感じさせたりするような危険物を持ち込まないでください。
 
-もし、あなたや他の参加者がハラスメントを受けたり、その他何か不快に思ったりすることがあれば、すぐに近くのイベントスタッフに教えてください。または、各イベントの問い合わせにご連絡ください。なお、ご連絡等頂いた場合、あなたの氏名を含む個人情報を匿名で扱うことはもちろん、個人情報保護法を含む法令に則った取り扱いをしますのでご安心ください。
+もし、あなたや他の参加者がハラスメントを受けたり、その他何か不快に思ったりすることがあれば、すぐに近くのイベントスタッフに教えてください。なお、ご連絡等頂いた場合、あなたの氏名を含む個人情報を匿名で扱うことはもちろん、個人情報保護法を含む法令に則った取り扱いをしますのでご安心ください。
 
 ## 違反時の対応
 
